@@ -1,4 +1,4 @@
-호출 url: /login
+호출 url: POST /login
 
 반환 값: 
 ```
