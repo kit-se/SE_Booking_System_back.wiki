@@ -3,7 +3,7 @@
 반환 값: 
 ```
 {
-    status: string, ( ex: success, fail )
+    status: string, // ex: success, fail
     result: string,
     isAdmin: boolean // 로그인 실패시 추가되지 않음.
 }
